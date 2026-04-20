@@ -1,6 +1,12 @@
 body {
     background-color: bisque;
     color: darkred;
-    }
+}
+
 footer {
-    font-size: smaller;color: darkgrey;}
+    font-size: smaller;color: darkgrey;
+}
+
+h2 {
+    color: magenta;
+}
